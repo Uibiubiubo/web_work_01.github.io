@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏴‍☠️ 神秘寻宝大冒险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- 背景动画层 -->
+        <div class="background-animation">
+            <div class="floating-treasure"></div>
+            <div class="floating-treasure"></div>
+            <div class="floating-treasure"></div>
+            <div class="stars"></div>
+        </div>
+
+        <!-- 游戏标题 -->
+        <header class="game-header">
+            <h1 class="game-title">🏴‍☠️ 神秘寻宝大冒险 🏴‍☠️</h1>
+            <div id="game-stats" class="game-stats-container"></div>
+        </header>
+
+        <!-- 主游戏区域 -->
+        <main class="game-main">
+            <div id="game-container" class="game-container">
+                <!-- 游戏内容将在这里动态加载 -->
+                <div class="loading-screen">
+                    <div class="treasure-chest-loading">
+                        <div class="chest-body"></div>
+                        <div class="chest-lid"></div>
+                    </div>
+                    <p>正在加载冒险...</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- 游戏控制面板 -->
+        <aside class="game-controls">
+            <div class="control-panel">
+                <button id="sound-toggle" class="control-btn" title="音效开关">🔊</button>
+                <button id="fullscreen-toggle" class="control-btn" title="全屏模式">⛶</button>
+                <button id="help-btn" class="control-btn" title="游戏帮助">❓</button>
+            </div>
+        </aside>
+
+        <!-- 帮助模态框 -->
+        <div id="help-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>🎮 游戏帮助</h2>
+                <div class="help-content">
+                    <h3>游戏目标</h3>
+                    <p>在这个神秘的寻宝冒险中，你需要通过智慧和勇气找到传说中的宝藏！</p>
+                    
+                    <h3>游戏玩法</h3>
+                    <ul>
+                        <li>🎯 做出明智的选择来推进故事</li>
+                        <li>🧩 解决谜题来解锁宝箱</li>
+                        <li>🎒 收集道具帮助你的冒险</li>
+                        <li>❤️ 保护你的生命值，避免游戏结束</li>
+                        <li>⭐ 获得更高的分数成为传奇冒险者</li>
+                    </ul>
+
+                    <h3>游戏提示</h3>
+                    <ul>
+                        <li>仔细阅读每个选项，不同的选择会有不同的结果</li>
+                        <li>收集的道具可能在关键时刻帮助你</li>
+                        <li>谜题答错会扣除生命值，要谨慎思考</li>
+                        <li>探索不同的路径可能发现意外的惊喜</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 音效文件（可选） -->
+    <audio id="background-music" loop>
+        <!-- 可以添加背景音乐文件 -->
+    </audio>
+    
+    <audio id="click-sound">
+        <!-- 可以添加点击音效文件 -->
+    </audio>
+
+    <!-- JavaScript文件 -->
+    <script src="treasure.js"></script>
+    <script src="game-ui.js"></script>
+</body>
+</html>
